@@ -3,11 +3,6 @@
 context('Actions', () => {
     beforeEach(() => {
       cy.visit('../../app/caesar/index.html')
-      // Automatiser la complétion du formulaire
-
-      // Automatiser la validation du formulaire
-
-      // Vérifier l'affichage du bon résultat
     })
     it('should encrypt ABC to DEF with a shift of 3', () => {
         cy.get('input[id="shift"]').type('3')
