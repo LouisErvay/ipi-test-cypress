@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caesar Cipher</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Caesar Cipher</h1>
+        <p class="subtitle">Chiffrez ou déchiffrez votre texte</p>
+
+        <label for="shift">Décalage</label>
+        <input type="number" id="shift" placeholder="Ex : 3" value="0">
+
+        <label for="input">Texte</label>
+        <input type="text" id="input" placeholder="Ex : ABC">
+
+        <div class="actions">
+            <button id="encrypt" type="button" onclick="encrypt()">Chiffrer</button>
+            <button id="decrypt" type="button" onclick="decrypt()">Déchiffrer</button>
+        </div>
+
+        <p id="output"></p>
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+</html>
